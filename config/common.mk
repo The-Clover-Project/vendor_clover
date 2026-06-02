@@ -294,6 +294,7 @@ PRODUCT_PACKAGES += \
     AndroidBlackThemeOverlay \
     DeviceConfigOverlay \
     DocumentsUIOverlay \
+    LineageFrameworksOverlay \
     NetworkStackOverlay \
     PermissionControllerOverlay
 
