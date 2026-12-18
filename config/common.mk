@@ -273,6 +273,9 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
 PRODUCT_PRODUCT_PROPERTIES += \
     dalvik.vm.systemuicompilerfilter=speed
 
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Launcher3QuickStep
+
 ifeq ($(TARGET_BUILD_VARIANT),userdebug)
 PRODUCT_PRODUCT_PROPERTIES += \
     debug.sf.enable_transaction_tracing=false
